@@ -1,160 +1,107 @@
-<h1 align="center"><strong>Joy Lukoji</strong></h1>
+<h1 align="center">Joy Lukoji Mbiya</h1>
 
 <p align="center">
-  <img src="profile-banner.svg" alt="AI and Software Engineering banner for Joy Lukoji" width="100%" />
+  <strong>AI researcher and full-stack developer</strong><br />
+  Lubumbashi, Democratic Republic of the Congo
 </p>
 
 <p align="center">
-  <a href="https://joyportfolio-six.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-1F6F5C?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" /></a>
-  <a href="https://github.com/joeylukoji"><img src="https://img.shields.io/badge/GITHUB-PROFILE-263238?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile" /></a>
+  <img src="profile-banner.svg" alt="Joy Lukoji, AI and software engineering" width="100%" />
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> · <a href="#research-and-preprints">Research</a> · <a href="#featured-projects">Featured projects</a> · <a href="#awards">Awards</a> · <a href="#stack-and-skills">Skills</a> · <a href="#professional-work">Professional work</a> · <a href="#contact">Contact</a>
+  <a href="https://joyportfolio-six.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/joy-mbiya-515575325/"><img src="https://img.shields.io/badge/LinkedIn-263238?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://dev.to/joy_mbiya_8dcbb609c498134"><img src="https://img.shields.io/badge/Articles-263238?style=for-the-badge&logo=devdotto&logoColor=white" alt="Articles on DEV" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24162170"><img src="https://img.shields.io/badge/Preprint-263238?style=for-the-badge&logo=doi&logoColor=white" alt="Preprint on Zenodo" /></a>
 </p>
 
----
+## About
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%231F6F5C" width="18" height="18" alt="" /> About me
+I study artificial intelligence at the Université Protestante de Lubumbashi (UPL) and build software for businesses, schools, and institutions. My work covers computer vision, generative design, ERP systems, and web and mobile platforms.
 
-Independent AI researcher and full-stack developer. I work across computer vision, generative design, intelligent systems, APIs, and web and mobile products. I care about software that is correct, measurable, and useful in the real world.
+- **Co-founder, tech and AI**, at EduPilot, a platform that helps private schools in Lubumbashi go digital
+- **Two awards** at Hacktoberfest Hack Day Lubumbashi 2026
+- **Open to** research collaborations, freelance projects, and AI or software consulting
 
-## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%231F6F5C" width="18" height="18" alt="" /> Stack & skills
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Languages & backend</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      </p>
+      <h3><a href="https://github.com/joeylukoji/Fast_Automatisation">Fast Automatisation</a></h3>
+      <p>Describe a task in plain language and get a visual workflow you can edit, simulate, and run after approval. <strong>Winner of two Hacktoberfest awards.</strong></p>
+      <p><sub>Gemma 4 · FastAPI · React · Docker</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>AI & data</h3>
-      <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
-        <img src="https://img.shields.io/badge/SegFormer-6A5ACD?style=flat-square" alt="SegFormer" />
-        <img src="https://img.shields.io/badge/Qwen-615CED?style=flat-square" alt="Qwen" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Frontend & mobile</h3>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/HTMX-3366CC?style=flat-square" alt="HTMX" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Tools & infrastructure</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/MCP-5B5BD6?style=flat-square" alt="Model Context Protocol" />
-        <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-## <img src="https://api.iconify.design/lucide/file-text.svg?color=%231F6F5C" width="18" height="18" alt="" /> Research and preprints
-
-### Preprint reference
-
-[A General Methodology for AI-Assisted, Evidence-Based and Cryptographically Verifiable Conditional Payment Systems](https://zenodo.org/records/24162170)
-
-A preprint on conditional payment systems, signed evidence, and cryptographically verifiable outcomes.
-
-<p>
-  <a href="https://zenodo.org/records/24162170"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24162170.svg" alt="DOI: 10.5281/zenodo.24162170" /></a>
-</p>
-
-## <img src="https://api.iconify.design/lucide/layers-3.svg?color=%231F6F5C" width="18" height="18" alt="" /> Featured projects
-
-<table>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/joeylukoji/archlux">archlux</a></h3>
-      <p><sub>AI · Computational design</sub></p>
-      <p>Repairs AI-generated floor plans into geometrically valid designs while preserving daylight.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/joeylukoji/A-AI">A-AI</a></h3>
-      <p><sub>Generative design · 3D</sub></p>
-      <p>Turns a natural-language brief into an editable 2D floor plan and a Blender 3D model.</p>
+      <p>Repairs AI-generated floor plans into geometrically valid ones while preserving daylight. Returned a certified valid plan for <strong>93.9% of 4,796 deliberately corrupted plans</strong>, based on 300 real apartments.</p>
+      <p><sub>Python · Exact geometry · Daylight simulation</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/joeylukoji/CanopyOS">CanopyOS</a></h3>
-      <p><sub>Computer vision · Climate</sub></p>
-      <p>Uses image segmentation to ground greening recommendations in a real place.</p>
+      <h3><a href="https://github.com/joeylukoji/PanlyackErp">PanlyackERP</a></h3>
+      <p>Turns a reviewed invoice into inventory, journal, and cash operations in a single PostgreSQL transaction. <a href="https://dev.to/joy_mbiya_8dcbb609c498134/panlyackerp-from-invoice-to-inventory-accounting-and-cash-4cne">Read the article</a></p>
+      <p><sub>Go · PostgreSQL · HTMX · FastAPI</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/joeylukoji/PanlyackErp">PanlyackErp</a></h3>
-      <p><sub>ERP · PostgreSQL</sub></p>
-      <p>Turns a reviewed invoice into inventory, journal, and cash operations in one PostgreSQL transaction.</p>
+      <h3><a href="https://github.com/joeylukoji/CanopyOS">CanopyOS</a></h3>
+      <p>Segments a photo of an outdoor place and suggests a greening action based on what it finds there. <a href="https://dev.to/joy_mbiya_8dcbb609c498134/canopyos-open-weight-vision-for-outdoor-urban-greening-observations-8j8">Read the article</a></p>
+      <p><sub>SegFormer · PyTorch · FastAPI · HTMX</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeylukoji/A-AI">A-AI</a></h3>
+      <p>Turns a written brief into an editable 2D floor plan, then into a 3D model.</p>
+      <p><sub>Go · PyTorch · Blender · Redis</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joeylukoji/SAKG">SAKG</a></h3>
+      <p>A knowledge graph of software architecture, built to link requirements, code, tests, and decisions for developers and AI agents.</p>
+      <p><sub>Python · Knowledge graphs · MCP</sub></p>
     </td>
   </tr>
 </table>
 
-## <img src="https://api.iconify.design/lucide/trophy.svg?color=%231F6F5C" width="18" height="18" alt="" /> Awards
+**More open source:** [Aurix](https://github.com/joeylukoji/Aurix) (conditional payments with signed evidence) · [Counts_for_me](https://github.com/joeylukoji/count_for_me) (cattle counting by drone) · [Qwen MCP](https://github.com/joeylukoji/Qwen_mcp) (local Excel analysis) · [MedDiag](https://github.com/joeylukoji/IA-detection-post-operation) (post-operative diagnosis prototype) · [Mesh AI](https://github.com/joeylukoji/Mesh_ai_project) (peer-to-peer mesh network) · [Frigate NVR](https://github.com/joeylukoji/Frigate-NVR-) (self-hosted video surveillance)
 
-**Best Open-Source AI Project** and **Best Use of Gemma 4** — both awarded for **Fast_automatisation** at Hacktoberfest Hack Day Lubumbashi, organized by DevCom_UPL on October 31, 2026.
+## Research
 
-<p align="center">
-  <a href="https://github.com/joeylukoji/joy_portfolio/blob/main/assets/img/hacktoberfest-2026-award.png"><img src="https://raw.githubusercontent.com/joeylukoji/joy_portfolio/main/assets/img/hacktoberfest-2026-award.png" alt="Hacktoberfest 2026 certificate: Joy Mbiya, Best Open-Source AI Project for Fast_automatisation" width="300" /></a>
-  <a href="https://github.com/joeylukoji/joy_portfolio/blob/main/assets/img/hacktoberfest-2026-gemma4-award.png"><img src="https://raw.githubusercontent.com/joeylukoji/joy_portfolio/main/assets/img/hacktoberfest-2026-gemma4-award.png" alt="Hacktoberfest 2026 certificate: Joy Mbiya, Best Use of Gemma 4 for Fast_automatisation" width="300" /></a>
-</p>
+**[A General Methodology for AI-Assisted, Evidence-Based and Cryptographically Verifiable Conditional Payment Systems](https://doi.org/10.5281/zenodo.24162170)**<br />
+Preprint, Zenodo. DOI: 10.5281/zenodo.24162170
 
-## <img src="https://api.iconify.design/lucide/building-2.svg?color=%231F6F5C" width="18" height="18" alt="" /> Professional work
+## Professional work
 
-### Université Protestante de Lubumbashi (UPL)
+| Organization | Work |
+|---|---|
+| **Université Protestante de Lubumbashi** | [University website](https://upl-univ.ac/) and multilingual CMS, [online library](https://bibliotheque.upl-univ.ac/), [UPL Pay](https://pay.upl-univ.ac/login) for academic fees, and the backend of a community platform |
+| **EduPilot** | Student management, automatic SMS to parents, and school websites |
+| **Groupe Kapata** | Web ERP for stock, cash, and customer receivables |
+| **MFL** | Desktop application for warehouse and store management |
 
-Production software used by university faculties, staff, and students.
+Most of this code is private. I can walk through some projects on request.
 
-| Project | Description | Stack |
-|---|---|---|
-| [UPL website & UPL Média](https://github.com/joeylukoji/website) | University website and multilingual CMS for events, publications, projects, calendars, and faculty-managed content. | Laravel · PHP · MySQL · Redis |
-| [UPL community platform](https://github.com/joeylukoji/upl_community_backend) | Backend for community chat, knowledge sharing, and information feeds. | Python |
-| [UPL university site](https://github.com/joeylukoji/upl-universit--site) · [live demo](https://upl-universit-site.vercel.app) | Earlier version of the public university site. | HTML · CSS · JavaScript |
+## Skills
 
-> These repositories are private because they belong to the institution. Code walkthroughs are available on request.
+| Area | Technologies |
+|---|---|
+| **AI and data** | PyTorch, Transformers, SegFormer, Gemma, Qwen, Ollama, MCP |
+| **Backend** | Python, Go, PHP, FastAPI, Django, Laravel, PostgreSQL, MySQL, Redis |
+| **Frontend and mobile** | TypeScript, React, React Native, HTMX, Tailwind CSS, Vite |
+| **Infrastructure** | Docker, Nginx, GitHub Actions |
 
-## <img src="https://api.iconify.design/lucide/globe-2.svg?color=%231F6F5C" width="18" height="18" alt="" /> More public work
+## Awards
 
-[IA-detection-post-operation](https://github.com/joeylukoji/IA-detection-post-operation) · [Qwen_mcp](https://github.com/joeylukoji/Qwen_mcp) · [Mesh_ai_project](https://github.com/joeylukoji/Mesh_ai_project) · [Ransom_war](https://github.com/joeylukoji/Ransom_war) · [Frigate-NVR-](https://github.com/joeylukoji/Frigate-NVR-) · [hexagone-connect](https://github.com/joeylukoji/hexagone-connect)
-
-## <img src="https://api.iconify.design/lucide/award.svg?color=%231F6F5C" width="18" height="18" alt="" /> DEV.to badges
+**Best Open-Source AI Project** and **Best Use of Gemma 4**, both for Fast Automatisation<br />
+Hacktoberfest Hack Day Lubumbashi, organized by DevCom_UPL, October 31, 2026
 
 <p>
-  <a href="https://dev.to/"><img src="https://media2.dev.to/dynamic/image/width=192,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fbadge%2Fbadge_image%2F506%2Fhf26-badge-completion.png" alt="DEV.to Hacktoberfest 2026 completion badge" /></a>
-  <a href="https://dev.to/"><img src="https://media2.dev.to/dynamic/image/width=192,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fbadge%2Fbadge_image%2F280%2FWriting_Streak_Badges-05.png" alt="DEV.to writing streak badge" /></a>
+  <a href="https://github.com/joeylukoji/joy_portfolio/blob/main/assets/img/hacktoberfest-2026-award.png"><img src="https://raw.githubusercontent.com/joeylukoji/joy_portfolio/main/assets/img/hacktoberfest-2026-award.png" alt="Certificate: Best Open-Source AI Project" width="300" /></a>
+  <a href="https://github.com/joeylukoji/joy_portfolio/blob/main/assets/img/hacktoberfest-2026-gemma4-award.png"><img src="https://raw.githubusercontent.com/joeylukoji/joy_portfolio/main/assets/img/hacktoberfest-2026-gemma4-award.png" alt="Certificate: Best Use of Gemma 4" width="300" /></a>
 </p>
 
-## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%231F6F5C" width="18" height="18" alt="" /> Other private work
+## Contact
 
-AI for video analysis and healthcare, VR surgical training, AI accounting, security-testing tools, marketplaces, education and ERP platforms, e-commerce, booking and visa services, NFC business cards, and client websites. Some projects are available to discuss on request.
-
----
-
-## <img src="https://api.iconify.design/lucide/mail.svg?color=%231F6F5C" width="18" height="18" alt="" /> Contact
-
-<p align="center">
-  Open to research collaborations, freelance work, and AI/software consulting.<br /><br />
-  <a href="https://joyportfolio-six.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-1F6F5C?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/joeylukoji"><img src="https://img.shields.io/badge/GITHUB-263238?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+Have a project or a research idea in mind? Reach me on [LinkedIn](https://www.linkedin.com/in/joy-mbiya-515575325/) or through my [portfolio](https://joyportfolio-six.vercel.app/).
