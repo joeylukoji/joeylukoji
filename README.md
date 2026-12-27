@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://joyportfolio-six.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/joy-mbiya-515575325/"><img src="https://img.shields.io/badge/LinkedIn-263238?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://dev.to/joy_mbiya_8dcbb609c498134"><img src="https://img.shields.io/badge/Articles-263238?style=for-the-badge&logo=devdotto&logoColor=white" alt="Articles on DEV" /></a>
-  <a href="https://doi.org/10.5281/zenodo.24162170"><img src="https://img.shields.io/badge/Preprint-263238?style=for-the-badge&logo=doi&logoColor=white" alt="Preprint on Zenodo" /></a>
+  <a href="https://joyportfolio-six.vercel.app/"><img src="assets/button-portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/joy-mbiya-515575325/"><img src="assets/button-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://dev.to/joy_mbiya_8dcbb609c498134"><img src="assets/button-articles.svg" alt="Articles on DEV" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24162170"><img src="assets/button-preprint.svg" alt="Preprint on Zenodo" /></a>
 </p>
 
 ## About
